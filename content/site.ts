@@ -6,11 +6,11 @@
 export const site = {
   name: "SATR.",
   nameAr: "سطر",
-  title: "SATR. | سطر — برمجيات مصممة على مقاس شغلك",
+  title: "SATR. | A Software Studio for Institutions",
   description:
-    "سطر (SATR.) استوديو برمجيات مصري بيبني للمؤسسات والجامعات والشركات مواقع وبوابات وأدوات داخلية ماشية على طريقة شغلها الحقيقية — مش قوالب جاهزة.",
+    "SATR. is an Egyptian software studio building websites, portals and internal tools for universities and companies, shaped around how your team actually works.",
   ogDescription:
-    "مواقع وبوابات وأدوات داخلية للمؤسسات — مصممة على طريقة شغلك الحقيقية، مش قوالب جاهزة.",
+    "Websites, portals and internal tools for institutions, built around how your team actually works.",
   locale: "ar_EG",
   themeColor: "#060606",
   ogImage: "/og.png",
